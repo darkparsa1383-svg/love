@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>20 ✨ Ocean Magic Awaits You ✨</title>
+  <meta name="description" content="Happy 20th Birthday my love! Dive into your special ocean day 🪼💙">
+  
+  <!-- Jellyfish favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🪼</text></svg>">
+  
+  <style>
+    :root {
+      --color-deep: #0a192f;
+      --color-midnight: #0f2b5b;
+      --color-blue-glow: #00d4ff;
+      --color-purple-glow: #a78bfa;
+      --color-pink-glow: #ff6bcb;
+      --color-cyan: #64ffda;
+    }
+
+    * { margin:0; padding:0; box-sizing:border-box; }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(to bottom, #000814 0%, #001233 40%, #0a2540 70%, #001f3f 100%);
+      color: white;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      overflow-x: hidden;
+      background-attachment: fixed;
+      position: relative;
+    }
+
+    .glow-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .jelly-glow {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(60px);
+      opacity: 0.18;
+      animation: float 25s infinite ease-in-out;
+    }
+
+    .j1 { width: 400px; height: 400px; background: var(--color-blue-glow); top: 10%; left: 15%; animation-delay: 0s; }
+    .j2 { width: 500px; height: 500px; background: var(--color-purple-glow); top: 45%; right: 20%; animation-delay: 8s; }
+    .j3 { width: 350px; height: 350px; background: var(--color-pink-glow); bottom: 15%; left: 25%; animation-delay: 15s; }
+
+    @keyframes float { 0%,100% { transform: translate(0, 0) scale(1); } 50% { transform: translate(60px, -80px) scale(1.1); } }
+
+    .jelly-container { position: absolute; width: 100%; height: 100%; top: 0; left: 0; pointer-events: none; z-index: 2; }
+
+    .jelly {
+      position: absolute;
+      width: 120px;
+      opacity: 0.7;
+      animation: drift linear infinite;
+      will-change: transform, opacity;
+    }
+
+    @keyframes drift {
+      0%   { transform: translateY(100vh) rotate(0deg); opacity: 0.3; }
+      20%  { opacity: 0.9; }
+      80%  { opacity: 0.9; }
+      100% { transform: translateY(-30vh) rotate(360deg); opacity: 0; }
+    }
+
+    .main-content {
+      position: relative;
+      z-index: 10;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: clamp(3.5rem, 8vw, 7rem);
+      font-weight: 900;
+      background: linear-gradient(90deg, #00d4ff, #a78bfa, #ff6bcb, #64ffda);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-size: 300% 300%;
+      animation: gradientFlow 12s ease infinite;
+      margin-bottom: 0.8rem;
+      text-shadow: 0 0 40px rgba(100, 255, 218, 0.5);
+    }
+
+    .subtitle { font-size: clamp(1.6rem, 5vw, 2.8rem); color: var(--color-cyan); margin: 0.6rem 0 2.5rem; font-weight: 300; letter-spacing: 2px; }
+
+    .age-circle {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 8px solid var(--color-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 2.5rem auto;
+      background: rgba(10, 37, 63, 0.4);
+      box-shadow: 0 0 50px rgba(100, 255, 218, 0.45);
+      position: relative;
+    }
+
+    .age-number {
+      font-size: 5.8rem;
+      font-weight: 900;
+      background: linear-gradient(45deg, var(--color-blue-glow), var(--color-pink-glow));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .cake-wrapper {
+      position: relative;
+      margin: 2.5rem 0 3.5rem;
+      padding: 1.8rem;
+      background: rgba(10, 25, 47, 0.65);
+      border-radius: 28px;
+      border: 2px solid rgba(100, 255, 218, 0.25);
+      box-shadow: 0 0 60px rgba(0, 212, 255, 0.35), inset 0 0 40px rgba(0, 212, 255, 0.15);
+      backdrop-filter: blur(12px);
+      transition: all 0.6s ease;
+      max-width: 90vw;
+      cursor: pointer;
+    }
+
+    .cake-wrapper:hover { transform: translateY(-8px) scale(1.02); }
+
+    .cake-img {
+      width: 100%;
+      max-width: 420px;
+      border-radius: 18px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.7);
+      transition: all 1.2s ease;
+    }
+
+    .message {
+      max-width: 680px;
+      font-size: 1.4rem;
+      line-height: 1.7;
+      margin: 2rem auto;
+      color: #c0d8ff;
+      opacity: 0.92;
+    }
+
+    .evil-laugh {
+      font-family: 'Comic Sans MS', cursive;
+      font-size: 2.2rem;
+      color: #ff6bcb;
+      margin: 2.5rem 0;
+      text-shadow: 0 0 20px #ff6bcb88;
+      animation: evilPulse 4s infinite;
+    }
+
+    @keyframes evilPulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+
+    .small-text { font-size: 1.1rem; color: #8899aa; margin-top: 3rem; opacity: 0.7; }
+
+    @keyframes gradientFlow {
+      0%   { background-position: 0% 50%; }
+      50%  { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .bubbles { position: fixed; inset: 0; pointer-events: none; z-index: 3; }
+
+    .bubble {
+      position: absolute;
+      background: rgba(100, 255, 218, 0.45);
+      border-radius: 50%;
+      box-shadow: 0 0 15px rgba(100, 255, 218, 0.7);
+      animation: rise linear infinite;
+    }
+
+    @keyframes rise {
+      0%   { transform: translateY(110vh) scale(0.4); opacity: 0.1; }
+      20%  { opacity: 0.8; }
+      90%  { opacity: 0.8; }
+      100% { transform: translateY(-20vh) scale(1); opacity: 0; }
+    }
+
+    .cake-caption {
+      margin-top: 1.5rem;
+      font-size: 1.5rem;
+      color: var(--color-cyan);
+      opacity: 0.92;
+      text-shadow: 0 0 15px rgba(100,255,218,0.6);
+      transition: all 0.8s ease;
+    }
+  </style>
+</head>
+<body>
+
+<div class="glow-layer">
+  <div class="jelly-glow j1"></div>
+  <div class="jelly-glow j2"></div>
+  <div class="jelly-glow j3"></div>
+</div>
+
+<div class="bubbles" id="bubbles"></div>
+<div class="jelly-container" id="jellies"></div>
+
+<div class="main-content">
+  <h1>Happy 20th Birthday Athena💙</h1>
+  <div class="subtitle">💙فلفلی💙</div>
+
+  <div class="age-circle">
+    <div class="age-number">20</div>
+  </div>
+
+  <!-- Interactive Cake -->
+  <div class="cake-wrapper" id="cakeContainer">
+    <img 
+      id="cakeImage"
+      src="https://thumbs.dreamstime.com/b/fantastical-cake-decorated-glowing-jellyfish-illuminated-vibrant-neon-colors-against-dark-background-generative-ai-331235386.jpg" 
+      alt="Glowing jellyfish birthday cake with lit candles"
+      class="cake-img">
+    <div class="cake-caption" id="cakeCaption">
+      خانوم خوشگله بزن روی عکس ببین چی میگه :)🕯️✨
+    </div>
+  </div>
+
+  <div class="message">
+    Twenty glowing years in the deep blue...<br>
+    If you were a jellyfish You would still be the most magical jellyfish in every ocean 🌊
+  </div>
+
+  <div class="small-text">
+    Made with love, ocean vibes & a little bit of mischief
+  </div>
+</div>
+
+<script>
+// Floating jellies
+function createJelly() {
+  const jelly = document.createElement('div');
+  jelly.className = 'jelly';
+  jelly.innerHTML = `
+    <svg viewBox="0 0 200 300" width="100%" height="100%">
+      <defs>
+        <radialGradient id="glow${Math.random().toString(36).slice(2)}">
+          <stop offset="0%" stop-color="#64ffda"/>
+          <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.3"/>
+        </radialGradient>
+      </defs>
+      <g opacity="0.85">
+        <ellipse cx="100" cy="80" rx="80" ry="60" fill="url(#glow${Math.random().toString(36).slice(2)})" />
+        <ellipse cx="100" cy="90" rx="70" ry="55" fill="#0a2540" opacity="0.6"/>
+        <path d="M60 140 Q40 220 50 280" stroke="#64ffda" stroke-width="12" fill="none" opacity="0.6"/>
+        <path d="M80 140 Q70 230 65 290" stroke="#a78bfa" stroke-width="10" fill="none" opacity="0.7"/>
+        <path d="M100 140 Q100 240 110 300" stroke="#ff6bcb" stroke-width="14" fill="none" opacity="0.55"/>
+        <path d="M120 140 Q130 210 135 280" stroke="#64ffda" stroke-width="11" fill="none" opacity="0.65"/>
+        <path d="M140 140 Q160 230 150 290" stroke="#a78bfa" stroke-width="9" fill="none" opacity="0.6"/>
+      </g>
+    </svg>
+  `;
+  const size = Math.random() * 80 + 60;
+  jelly.style.width = size + 'px';
+  jelly.style.left = Math.random() * 100 + 'vw';
+  jelly.style.animationDuration = (Math.random() * 35 + 30) + 's';
+  jelly.style.animationDelay = Math.random() * 15 + 's';
+  document.getElementById('jellies').appendChild(jelly);
+  setTimeout(() => jelly.remove(), 60000);
+}
+
+setInterval(createJelly, 1800);
+for(let i = 0; i < 6; i++) createJelly();
+
+// Bubbles
+function createBubble() {
+  const bubble = document.createElement('div');
+  bubble.className = 'bubble';
+  const size = Math.random() * 18 + 6;
+  bubble.style.width = size + 'px';
+  bubble.style.height = size + 'px';
+  bubble.style.left = Math.random() * 100 + 'vw';
+  bubble.style.animationDuration = (Math.random() * 12 + 8) + 's';
+  bubble.style.animationDelay = Math.random() * 8 + 's';
+  document.getElementById('bubbles').appendChild(bubble);
+  setTimeout(() => bubble.remove(), 20000);
+}
+
+setInterval(createBubble, 400);
+for(let i = 0; i < 12; i++) createBubble();
+
+// Cake interaction
+const cakeContainer = document.getElementById('cakeContainer');
+const cakeImage = document.getElementById('cakeImage');
+const cakeCaption = document.getElementById('cakeCaption');
+
+const litCake = "https://thumbs.dreamstime.com/b/fantastical-cake-decorated-glowing-jellyfish-illuminated-vibrant-neon-colors-against-dark-background-generative-ai-331235386.jpg";
+const blownCake = "https://thumbs.dreamstime.com/b/ombre-blue-cake-illustration-elegant-navy-sky-tiered-flowers-cascading-ombre-blue-cake-ombre-blue-cake-375836435.jpg";
+
+let isLit = true;
+
+cakeContainer.addEventListener('click', () => {
+  if (isLit) {
+    cakeImage.src = blownCake;
+    cakeImage.style.filter = "brightness(0.75) contrast(1.15)";
+    cakeCaption.innerHTML = "موهاهاها تولدت مبارک💙✨";
+    cakeContainer.style.transform = 'scale(1.04)';
+    setTimeout(() => { cakeContainer.style.transform = 'scale(1)'; }, 600);
+    isLit = false;
+  } else {
+    cakeImage.src = litCake;
+    cakeImage.style.filter = "none";
+    cakeCaption.innerHTML = "خانوم خوشگله بزن روی عکس ببین چی میگه :)🕯️✨";
+    isLit = true;
+  }
+});
+</script>
+</body>
+</html>
